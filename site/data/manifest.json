@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T03:46:38.385156+09:00",
-  "base_date": "2026-12-28",
+  "generated_at": "2026-12-30T01:19:59.035403+09:00",
+  "base_date": "2026-12-29",
   "markets": [
     "KOSPI",
     "KOSDAQ"
@@ -29,5 +29,5 @@
     }
   ],
   "top_n": 20,
-  "ticker_count": 257
+  "ticker_count": 250
 }

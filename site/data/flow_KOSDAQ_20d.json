@@ -1,8 +1,8 @@
 {
   "market": "KOSDAQ",
   "period_days": 20,
-  "base_date": "2026-12-29",
-  "start_date": "2026-12-01",
+  "base_date": "2026-12-30",
+  "start_date": "2026-12-02",
   "investors": {
     "기관합계": {
       "label": "기관 (전체)",
@@ -12,121 +12,121 @@
             "rank": 1,
             "ticker": "010170",
             "name": "대한광통신",
-            "net_value_eok": 1318.1
+            "net_value_eok": 1312.1
           },
           {
             "rank": 2,
             "ticker": "347700",
             "name": "스피어",
-            "net_value_eok": 782.4
+            "net_value_eok": 845.0
           },
           {
             "rank": 3,
             "ticker": "310210",
             "name": "보로노이",
-            "net_value_eok": 755.0
+            "net_value_eok": 776.0
           },
           {
             "rank": 4,
-            "ticker": "115180",
-            "name": "큐리언트",
-            "net_value_eok": 612.6
+            "ticker": "095610",
+            "name": "테스",
+            "net_value_eok": 619.1
           },
           {
             "rank": 5,
             "ticker": "121600",
             "name": "나노신소재",
-            "net_value_eok": 598.3
+            "net_value_eok": 619.0
           },
           {
             "rank": 6,
-            "ticker": "095610",
-            "name": "테스",
-            "net_value_eok": 541.4
+            "ticker": "115180",
+            "name": "큐리언트",
+            "net_value_eok": 606.6
           },
           {
             "rank": 7,
             "ticker": "226950",
             "name": "올릭스",
-            "net_value_eok": 507.4
+            "net_value_eok": 581.8
           },
           {
             "rank": 8,
             "ticker": "468530",
             "name": "프로티나",
-            "net_value_eok": 489.4
+            "net_value_eok": 478.5
           },
           {
             "rank": 9,
-            "ticker": "218410",
-            "name": "RFHIC",
-            "net_value_eok": 460.8
+            "ticker": "127120",
+            "name": "제이에스링크",
+            "net_value_eok": 467.1
           },
           {
             "rank": 10,
-            "ticker": "127120",
-            "name": "제이에스링크",
-            "net_value_eok": 458.7
+            "ticker": "218410",
+            "name": "RFHIC",
+            "net_value_eok": 455.9
           },
           {
             "rank": 11,
             "ticker": "356860",
             "name": "티엘비",
-            "net_value_eok": 454.9
+            "net_value_eok": 449.6
           },
           {
             "rank": 12,
-            "ticker": "131290",
-            "name": "티에스이",
-            "net_value_eok": 401.3
+            "ticker": "252990",
+            "name": "샘씨엔에스",
+            "net_value_eok": 429.1
           },
           {
             "rank": 13,
             "ticker": "086450",
             "name": "DK센텔리안",
-            "net_value_eok": 398.6
+            "net_value_eok": 415.4
           },
           {
             "rank": 14,
-            "ticker": "083450",
-            "name": "GST",
-            "net_value_eok": 386.8
+            "ticker": "078600",
+            "name": "대주전자재료",
+            "net_value_eok": 411.0
           },
           {
             "rank": 15,
-            "ticker": "252990",
-            "name": "샘씨엔에스",
-            "net_value_eok": 386.5
+            "ticker": "083450",
+            "name": "GST",
+            "net_value_eok": 389.5
           },
           {
             "rank": 16,
-            "ticker": "036540",
-            "name": "SFA반도체",
-            "net_value_eok": 350.1
+            "ticker": "295310",
+            "name": "에이치브이엠",
+            "net_value_eok": 377.0
           },
           {
             "rank": 17,
-            "ticker": "456160",
-            "name": "지투지바이오",
-            "net_value_eok": 341.4
+            "ticker": "058470",
+            "name": "리노공업",
+            "net_value_eok": 375.1
           },
           {
             "rank": 18,
-            "ticker": "078600",
-            "name": "대주전자재료",
-            "net_value_eok": 341.2
+            "ticker": "476830",
+            "name": "알지노믹스",
+            "net_value_eok": 356.1
           },
           {
             "rank": 19,
-            "ticker": "476830",
-            "name": "알지노믹스",
-            "net_value_eok": 336.9
+            "ticker": "232140",
+            "name": "와이씨",
+            "net_value_eok": 333.4
           },
           {
             "rank": 20,
-            "ticker": "295310",
-            "name": "에이치브이엠",
-            "net_value_eok": 330.7
+            "ticker": "036540",
+            "name": "SFA반도체",
+            "net_value_eok": 305.9
           }
         ],
         "net_sell": [
@@ -134,121 +134,121 @@
             "rank": 1,
             "ticker": "277810",
             "name": "레인보우로보틱스",
-            "net_value_eok": 1503.5
+            "net_value_eok": 1467.6
           },
           {
             "rank": 2,
             "ticker": "108490",
             "name": "로보티즈",
-            "net_value_eok": 1179.8
+            "net_value_eok": 1129.1
           },
           {
             "rank": 3,
             "ticker": "0091L0",
             "name": "엔키화이트햇",
-            "net_value_eok": 1066.6
+            "net_value_eok": 1079.0
           },
           {
             "rank": 4,
-            "ticker": "214450",
-            "name": "파마리서치",
-            "net_value_eok": 693.2
+            "ticker": "089970",
+            "name": "브이엠",
+            "net_value_eok": 640.4
           },
           {
             "rank": 5,
-            "ticker": "089970",
-            "name": "브이엠",
-            "net_value_eok": 636.8
+            "ticker": "214450",
+            "name": "파마리서치",
+            "net_value_eok": 555.1
           },
           {
             "rank": 6,
             "ticker": "036930",
             "name": "주성엔지니어링",
-            "net_value_eok": 497.8
+            "net_value_eok": 497.7
           },
           {
             "rank": 7,
-            "ticker": "067310",
-            "name": "하나마이크론",
-            "net_value_eok": 436.3
+            "ticker": "357780",
+            "name": "솔브레인",
+            "net_value_eok": 427.2
           },
           {
             "rank": 8,
-            "ticker": "196170",
-            "name": "알테오젠",
-            "net_value_eok": 436.1
+            "ticker": "067310",
+            "name": "하나마이크론",
+            "net_value_eok": 422.9
           },
           {
             "rank": 9,
-            "ticker": "357780",
-            "name": "솔브레인",
-            "net_value_eok": 434.0
+            "ticker": "480200",
+            "name": "인터엑스",
+            "net_value_eok": 381.2
           },
           {
             "rank": 10,
-            "ticker": "086520",
-            "name": "에코프로",
-            "net_value_eok": 388.9
+            "ticker": "403870",
+            "name": "HPSP",
+            "net_value_eok": 318.0
           },
           {
             "rank": 11,
-            "ticker": "480200",
-            "name": "인터엑스",
-            "net_value_eok": 382.6
+            "ticker": "084370",
+            "name": "유진테크",
+            "net_value_eok": 315.3
           },
           {
             "rank": 12,
-            "ticker": "403870",
-            "name": "HPSP",
-            "net_value_eok": 343.9
+            "ticker": "095340",
+            "name": "ISC",
+            "net_value_eok": 300.7
           },
           {
             "rank": 13,
-            "ticker": "095340",
-            "name": "ISC",
-            "net_value_eok": 324.5
+            "ticker": "196170",
+            "name": "알테오젠",
+            "net_value_eok": 287.0
           },
           {
             "rank": 14,
-            "ticker": "084370",
-            "name": "유진테크",
-            "net_value_eok": 318.8
+            "ticker": "222800",
+            "name": "심텍",
+            "net_value_eok": 279.0
           },
           {
             "rank": 15,
             "ticker": "039030",
             "name": "이오테크닉스",
-            "net_value_eok": 310.1
+            "net_value_eok": 277.8
           },
           {
             "rank": 16,
-            "ticker": "039200",
-            "name": "오스코텍",
-            "net_value_eok": 300.7
+            "ticker": "089030",
+            "name": "테크윙",
+            "net_value_eok": 275.6
           },
           {
             "rank": 17,
-            "ticker": "089030",
-            "name": "테크윙",
-            "net_value_eok": 288.4
+            "ticker": "319660",
+            "name": "피에스케이",
+            "net_value_eok": 267.9
           },
           {
             "rank": 18,
-            "ticker": "319660",
-            "name": "피에스케이",
-            "net_value_eok": 260.1
+            "ticker": "0159M0",
+            "name": "엠디에스코리아",
+            "net_value_eok": 257.3
           },
           {
             "rank": 19,
-            "ticker": "0159M0",
-            "name": "엠디에스코리아",
-            "net_value_eok": 257.1
+            "ticker": "089890",
+            "name": "코세스",
+            "net_value_eok": 235.8
           },
           {
             "rank": 20,
-            "ticker": "222800",
-            "name": "심텍",
-            "net_value_eok": 252.0
+            "ticker": "082270",
+            "name": "젬백스",
+            "net_value_eok": 230.0
           }
         ]
       }
@@ -261,243 +261,243 @@
             "rank": 1,
             "ticker": "298380",
             "name": "에이비엘바이오",
-            "net_value_eok": 283.2
+            "net_value_eok": 292.4
           },
           {
             "rank": 2,
-            "ticker": "218410",
-            "name": "RFHIC",
-            "net_value_eok": 272.0
+            "ticker": "121600",
+            "name": "나노신소재",
+            "net_value_eok": 259.1
           },
           {
             "rank": 3,
             "ticker": "078600",
             "name": "대주전자재료",
-            "net_value_eok": 228.6
+            "net_value_eok": 251.6
           },
           {
             "rank": 4,
-            "ticker": "126340",
-            "name": "비나텍",
-            "net_value_eok": 208.1
+            "ticker": "218410",
+            "name": "RFHIC",
+            "net_value_eok": 251.5
           },
           {
             "rank": 5,
-            "ticker": "121600",
-            "name": "나노신소재",
-            "net_value_eok": 199.8
+            "ticker": "226950",
+            "name": "올릭스",
+            "net_value_eok": 191.1
           },
           {
             "rank": 6,
-            "ticker": "226950",
-            "name": "올릭스",
-            "net_value_eok": 194.3
+            "ticker": "126340",
+            "name": "비나텍",
+            "net_value_eok": 175.1
           },
           {
             "rank": 7,
-            "ticker": "010170",
-            "name": "대한광통신",
-            "net_value_eok": 164.6
+            "ticker": "476830",
+            "name": "알지노믹스",
+            "net_value_eok": 155.0
           },
           {
             "rank": 8,
-            "ticker": "141080",
-            "name": "리가켐바이오",
-            "net_value_eok": 151.6
+            "ticker": "010170",
+            "name": "대한광통신",
+            "net_value_eok": 154.0
           },
           {
             "rank": 9,
-            "ticker": "476830",
-            "name": "알지노믹스",
-            "net_value_eok": 142.1
+            "ticker": "141080",
+            "name": "리가켐바이오",
+            "net_value_eok": 152.4
           },
           {
             "rank": 10,
-            "ticker": "095610",
-            "name": "테스",
-            "net_value_eok": 132.5
+            "ticker": "247540",
+            "name": "에코프로비엠",
+            "net_value_eok": 145.8
           },
           {
             "rank": 11,
-            "ticker": "042000",
-            "name": "카페24",
-            "net_value_eok": 112.3
+            "ticker": "095610",
+            "name": "테스",
+            "net_value_eok": 126.5
           },
           {
             "rank": 12,
-            "ticker": "064290",
-            "name": "인텍플러스",
-            "net_value_eok": 105.4
+            "ticker": "042000",
+            "name": "카페24",
+            "net_value_eok": 111.8
           },
           {
             "rank": 13,
-            "ticker": "458870",
-            "name": "씨어스",
-            "net_value_eok": 95.0
+            "ticker": "000250",
+            "name": "삼천당제약",
+            "net_value_eok": 107.7
           },
           {
             "rank": 14,
-            "ticker": "468530",
-            "name": "프로티나",
-            "net_value_eok": 94.6
+            "ticker": "458870",
+            "name": "씨어스",
+            "net_value_eok": 92.7
           },
           {
             "rank": 15,
-            "ticker": "456160",
-            "name": "지투지바이오",
-            "net_value_eok": 89.8
+            "ticker": "420770",
+            "name": "기가비스",
+            "net_value_eok": 87.8
           },
           {
             "rank": 16,
-            "ticker": "247540",
-            "name": "에코프로비엠",
-            "net_value_eok": 86.0
+            "ticker": "347700",
+            "name": "스피어",
+            "net_value_eok": 81.5
           },
           {
             "rank": 17,
-            "ticker": "420770",
-            "name": "기가비스",
-            "net_value_eok": 76.9
+            "ticker": "468530",
+            "name": "프로티나",
+            "net_value_eok": 79.3
           },
           {
             "rank": 18,
-            "ticker": "000250",
-            "name": "삼천당제약",
-            "net_value_eok": 76.7
+            "ticker": "263860",
+            "name": "지니언스",
+            "net_value_eok": 76.2
           },
           {
             "rank": 19,
-            "ticker": "263860",
-            "name": "지니언스",
-            "net_value_eok": 73.4
+            "ticker": "214150",
+            "name": "클래시스",
+            "net_value_eok": 70.5
           },
           {
             "rank": 20,
-            "ticker": "214150",
-            "name": "클래시스",
-            "net_value_eok": 72.8
+            "ticker": "257720",
+            "name": "실리콘투",
+            "net_value_eok": 70.4
           }
         ],
         "net_sell": [
           {
             "rank": 1,
-            "ticker": "214450",
-            "name": "파마리서치",
-            "net_value_eok": 339.8
+            "ticker": "053800",
+            "name": "안랩",
+            "net_value_eok": 317.3
           },
           {
             "rank": 2,
-            "ticker": "053800",
-            "name": "안랩",
-            "net_value_eok": 319.3
+            "ticker": "214450",
+            "name": "파마리서치",
+            "net_value_eok": 296.8
           },
           {
             "rank": 3,
             "ticker": "277810",
             "name": "레인보우로보틱스",
-            "net_value_eok": 247.7
+            "net_value_eok": 256.7
           },
           {
             "rank": 4,
             "ticker": "319660",
             "name": "피에스케이",
-            "net_value_eok": 156.3
+            "net_value_eok": 175.1
           },
           {
             "rank": 5,
             "ticker": "036930",
             "name": "주성엔지니어링",
-            "net_value_eok": 143.5
+            "net_value_eok": 167.1
           },
           {
             "rank": 6,
             "ticker": "039030",
             "name": "이오테크닉스",
-            "net_value_eok": 107.3
+            "net_value_eok": 164.0
           },
           {
             "rank": 7,
             "ticker": "357780",
             "name": "솔브레인",
-            "net_value_eok": 82.4
+            "net_value_eok": 86.7
           },
           {
             "rank": 8,
-            "ticker": "089890",
-            "name": "코세스",
-            "net_value_eok": 77.2
+            "ticker": "005290",
+            "name": "동진쎄미켐",
+            "net_value_eok": 78.8
           },
           {
             "rank": 9,
-            "ticker": "241710",
-            "name": "코스메카코리아",
-            "net_value_eok": 68.6
+            "ticker": "196170",
+            "name": "알테오젠",
+            "net_value_eok": 76.6
           },
           {
             "rank": 10,
-            "ticker": "178320",
-            "name": "서진시스템",
-            "net_value_eok": 61.1
+            "ticker": "089890",
+            "name": "코세스",
+            "net_value_eok": 74.2
           },
           {
             "rank": 11,
-            "ticker": "039200",
-            "name": "오스코텍",
-            "net_value_eok": 60.6
+            "ticker": "058470",
+            "name": "리노공업",
+            "net_value_eok": 68.0
           },
           {
             "rank": 12,
-            "ticker": "196170",
-            "name": "알테오젠",
-            "net_value_eok": 58.0
+            "ticker": "036540",
+            "name": "SFA반도체",
+            "net_value_eok": 65.7
           },
           {
             "rank": 13,
-            "ticker": "043260",
-            "name": "성호전자",
-            "net_value_eok": 56.9
+            "ticker": "058970",
+            "name": "엠로",
+            "net_value_eok": 59.8
           },
           {
             "rank": 14,
-            "ticker": "204620",
-            "name": "글로벌텍스프리",
-            "net_value_eok": 56.4
+            "ticker": "131970",
+            "name": "두산테스나",
+            "net_value_eok": 57.8
           },
           {
             "rank": 15,
             "ticker": "347850",
             "name": "디앤디파마텍",
-            "net_value_eok": 55.1
+            "net_value_eok": 56.2
           },
           {
             "rank": 16,
-            "ticker": "058470",
-            "name": "리노공업",
-            "net_value_eok": 53.8
+            "ticker": "043260",
+            "name": "성호전자",
+            "net_value_eok": 55.5
           },
           {
             "rank": 17,
-            "ticker": "171090",
-            "name": "선익시스템",
-            "net_value_eok": 52.9
+            "ticker": "204620",
+            "name": "글로벌텍스프리",
+            "net_value_eok": 54.8
           },
           {
             "rank": 18,
-            "ticker": "005290",
-            "name": "동진쎄미켐",
-            "net_value_eok": 52.3
+            "ticker": "052400",
+            "name": "코나아이",
+            "net_value_eok": 51.3
           },
           {
             "rank": 19,
-            "ticker": "052400",
-            "name": "코나아이",
-            "net_value_eok": 48.6
+            "ticker": "031980",
+            "name": "피에스케이홀딩스",
+            "net_value_eok": 50.8
           },
           {
             "rank": 20,
-            "ticker": "293490",
-            "name": "카카오게임즈",
-            "net_value_eok": 45.7
+            "ticker": "403870",
+            "name": "HPSP",
+            "net_value_eok": 47.9
           }
         ]
       }
@@ -510,121 +510,121 @@
             "rank": 1,
             "ticker": "196170",
             "name": "알테오젠",
-            "net_value_eok": 1187.1
+            "net_value_eok": 1010.9
           },
           {
             "rank": 2,
             "ticker": "277810",
             "name": "레인보우로보틱스",
-            "net_value_eok": 728.1
+            "net_value_eok": 559.7
           },
           {
             "rank": 3,
-            "ticker": "222800",
-            "name": "심텍",
-            "net_value_eok": 596.9
+            "ticker": "214450",
+            "name": "파마리서치",
+            "net_value_eok": 526.2
           },
           {
             "rank": 4,
-            "ticker": "214450",
-            "name": "파마리서치",
-            "net_value_eok": 569.9
+            "ticker": "086520",
+            "name": "에코프로",
+            "net_value_eok": 414.4
           },
           {
             "rank": 5,
-            "ticker": "108490",
-            "name": "로보티즈",
-            "net_value_eok": 545.2
+            "ticker": "222800",
+            "name": "심텍",
+            "net_value_eok": 353.6
           },
           {
             "rank": 6,
-            "ticker": "058610",
-            "name": "에스피지",
-            "net_value_eok": 336.7
+            "ticker": "108490",
+            "name": "로보티즈",
+            "net_value_eok": 346.6
           },
           {
             "rank": 7,
-            "ticker": "247540",
-            "name": "에코프로비엠",
-            "net_value_eok": 328.0
+            "ticker": "328130",
+            "name": "루닛",
+            "net_value_eok": 308.1
           },
           {
             "rank": 8,
-            "ticker": "039030",
-            "name": "이오테크닉스",
-            "net_value_eok": 292.8
+            "ticker": "247540",
+            "name": "에코프로비엠",
+            "net_value_eok": 307.9
           },
           {
             "rank": 9,
-            "ticker": "290550",
-            "name": "디케이티",
-            "net_value_eok": 290.0
+            "ticker": "178320",
+            "name": "서진시스템",
+            "net_value_eok": 286.1
           },
           {
             "rank": 10,
-            "ticker": "086520",
-            "name": "에코프로",
-            "net_value_eok": 270.4
+            "ticker": "357780",
+            "name": "솔브레인",
+            "net_value_eok": 274.0
           },
           {
             "rank": 11,
-            "ticker": "357780",
-            "name": "솔브레인",
-            "net_value_eok": 265.0
+            "ticker": "058610",
+            "name": "에스피지",
+            "net_value_eok": 268.8
           },
           {
             "rank": 12,
-            "ticker": "080220",
-            "name": "제주반도체",
-            "net_value_eok": 258.1
+            "ticker": "039030",
+            "name": "이오테크닉스",
+            "net_value_eok": 242.1
           },
           {
             "rank": 13,
-            "ticker": "253590",
-            "name": "네오셈",
-            "net_value_eok": 233.5
+            "ticker": "084370",
+            "name": "유진테크",
+            "net_value_eok": 220.8
           },
           {
             "rank": 14,
-            "ticker": "319660",
-            "name": "피에스케이",
-            "net_value_eok": 228.7
+            "ticker": "253590",
+            "name": "네오셈",
+            "net_value_eok": 219.0
           },
           {
             "rank": 15,
-            "ticker": "064760",
-            "name": "티씨케이",
-            "net_value_eok": 224.0
+            "ticker": "035900",
+            "name": "JYP Ent.",
+            "net_value_eok": 212.9
           },
           {
             "rank": 16,
-            "ticker": "000250",
-            "name": "삼천당제약",
-            "net_value_eok": 215.0
+            "ticker": "319660",
+            "name": "피에스케이",
+            "net_value_eok": 200.8
           },
           {
             "rank": 17,
-            "ticker": "328130",
-            "name": "루닛",
-            "net_value_eok": 212.0
+            "ticker": "0158J0",
+            "name": "제논",
+            "net_value_eok": 188.7
           },
           {
             "rank": 18,
-            "ticker": "358570",
-            "name": "지아이이노베이션",
-            "net_value_eok": 186.3
+            "ticker": "122640",
+            "name": "예스티",
+            "net_value_eok": 183.3
           },
           {
             "rank": 19,
-            "ticker": "356680",
-            "name": "엑스게이트",
-            "net_value_eok": 180.8
+            "ticker": "290650",
+            "name": "엘앤씨바이오",
+            "net_value_eok": 183.2
           },
           {
             "rank": 20,
-            "ticker": "041510",
-            "name": "에스엠",
-            "net_value_eok": 170.6
+            "ticker": "290550",
+            "name": "디케이티",
+            "net_value_eok": 176.8
           }
         ],
         "net_sell": [
@@ -632,121 +632,121 @@
             "rank": 1,
             "ticker": "298380",
             "name": "에이비엘바이오",
-            "net_value_eok": 1119.7
+            "net_value_eok": 1088.2
           },
           {
             "rank": 2,
             "ticker": "010170",
             "name": "대한광통신",
-            "net_value_eok": 1003.0
+            "net_value_eok": 1001.5
           },
           {
             "rank": 3,
-            "ticker": "310210",
-            "name": "보로노이",
-            "net_value_eok": 481.5
+            "ticker": "053800",
+            "name": "안랩",
+            "net_value_eok": 700.9
           },
           {
             "rank": 4,
-            "ticker": "095610",
-            "name": "테스",
-            "net_value_eok": 467.4
+            "ticker": "310210",
+            "name": "보로노이",
+            "net_value_eok": 585.1
           },
           {
             "rank": 5,
-            "ticker": "053800",
-            "name": "안랩",
-            "net_value_eok": 466.1
+            "ticker": "095610",
+            "name": "테스",
+            "net_value_eok": 565.3
           },
           {
             "rank": 6,
-            "ticker": "131290",
-            "name": "티에스이",
-            "net_value_eok": 397.5
+            "ticker": "476830",
+            "name": "알지노믹스",
+            "net_value_eok": 417.1
           },
           {
             "rank": 7,
-            "ticker": "476830",
-            "name": "알지노믹스",
-            "net_value_eok": 394.7
+            "ticker": "141080",
+            "name": "리가켐바이오",
+            "net_value_eok": 407.9
           },
           {
             "rank": 8,
-            "ticker": "141080",
-            "name": "리가켐바이오",
-            "net_value_eok": 387.1
+            "ticker": "030530",
+            "name": "원익홀딩스",
+            "net_value_eok": 386.7
           },
           {
             "rank": 9,
-            "ticker": "030530",
-            "name": "원익홀딩스",
-            "net_value_eok": 381.5
+            "ticker": "083450",
+            "name": "GST",
+            "net_value_eok": 368.7
           },
           {
             "rank": 10,
-            "ticker": "083450",
-            "name": "GST",
-            "net_value_eok": 351.4
+            "ticker": "131290",
+            "name": "티에스이",
+            "net_value_eok": 351.1
           },
           {
             "rank": 11,
-            "ticker": "127120",
-            "name": "제이에스링크",
-            "net_value_eok": 329.9
+            "ticker": "356860",
+            "name": "티엘비",
+            "net_value_eok": 338.0
           },
           {
             "rank": 12,
-            "ticker": "115180",
-            "name": "큐리언트",
-            "net_value_eok": 308.0
+            "ticker": "127120",
+            "name": "제이에스링크",
+            "net_value_eok": 337.0
           },
           {
             "rank": 13,
-            "ticker": "031330",
-            "name": "에스에이엠티",
-            "net_value_eok": 298.7
+            "ticker": "115180",
+            "name": "큐리언트",
+            "net_value_eok": 330.6
           },
           {
             "rank": 14,
             "ticker": "458870",
             "name": "씨어스",
-            "net_value_eok": 272.8
+            "net_value_eok": 294.6
           },
           {
             "rank": 15,
-            "ticker": "050890",
-            "name": "쏠리드",
-            "net_value_eok": 265.3
+            "ticker": "031330",
+            "name": "에스에이엠티",
+            "net_value_eok": 290.5
           },
           {
             "rank": 16,
-            "ticker": "031980",
-            "name": "피에스케이홀딩스",
-            "net_value_eok": 264.6
+            "ticker": "050890",
+            "name": "쏠리드",
+            "net_value_eok": 261.2
           },
           {
             "rank": 17,
-            "ticker": "356860",
-            "name": "티엘비",
-            "net_value_eok": 260.8
+            "ticker": "083650",
+            "name": "비에이치아이",
+            "net_value_eok": 256.4
           },
           {
             "rank": 18,
-            "ticker": "083650",
-            "name": "비에이치아이",
-            "net_value_eok": 254.6
+            "ticker": "027360",
+            "name": "아주IB투자",
+            "net_value_eok": 247.0
           },
           {
             "rank": 19,
             "ticker": "025900",
             "name": "동화기업",
-            "net_value_eok": 244.7
+            "net_value_eok": 243.3
           },
           {
             "rank": 20,
-            "ticker": "086450",
-            "name": "DK센텔리안",
-            "net_value_eok": 223.8
+            "ticker": "226950",
+            "name": "올릭스",
+            "net_value_eok": 242.3
           }
         ]
       }
@@ -757,123 +757,123 @@
         "net_buy": [
           {
             "rank": 1,
-            "ticker": "310210",
-            "name": "보로노이",
-            "net_value_eok": 301.5
+            "ticker": "053800",
+            "name": "안랩",
+            "net_value_eok": 330.8
           },
           {
             "rank": 2,
-            "ticker": "053800",
-            "name": "안랩",
-            "net_value_eok": 260.7
+            "ticker": "310210",
+            "name": "보로노이",
+            "net_value_eok": 279.5
           },
           {
             "rank": 3,
             "ticker": "468530",
             "name": "프로티나",
-            "net_value_eok": 255.6
+            "net_value_eok": 261.0
           },
           {
             "rank": 4,
-            "ticker": "263860",
-            "name": "지니언스",
-            "net_value_eok": 156.7
+            "ticker": "226950",
+            "name": "올릭스",
+            "net_value_eok": 206.7
           },
           {
             "rank": 5,
-            "ticker": "226950",
-            "name": "올릭스",
-            "net_value_eok": 151.0
+            "ticker": "092870",
+            "name": "엑시콘",
+            "net_value_eok": 138.6
           },
           {
             "rank": 6,
             "ticker": "471800",
             "name": "에이엘로봇",
-            "net_value_eok": 147.6
+            "net_value_eok": 133.5
           },
           {
             "rank": 7,
-            "ticker": "092870",
-            "name": "엑시콘",
-            "net_value_eok": 142.8
+            "ticker": "232140",
+            "name": "와이씨",
+            "net_value_eok": 131.5
           },
           {
             "rank": 8,
-            "ticker": "232140",
-            "name": "와이씨",
-            "net_value_eok": 136.4
+            "ticker": "003380",
+            "name": "하림지주",
+            "net_value_eok": 128.2
           },
           {
             "rank": 9,
-            "ticker": "003380",
-            "name": "하림지주",
-            "net_value_eok": 122.8
+            "ticker": "354320",
+            "name": "알멕",
+            "net_value_eok": 121.7
           },
           {
             "rank": 10,
             "ticker": "252990",
             "name": "샘씨엔에스",
-            "net_value_eok": 117.0
+            "net_value_eok": 113.2
           },
           {
             "rank": 11,
-            "ticker": "354320",
-            "name": "알멕",
-            "net_value_eok": 107.9
+            "ticker": "277810",
+            "name": "레인보우로보틱스",
+            "net_value_eok": 111.3
           },
           {
             "rank": 12,
-            "ticker": "277810",
-            "name": "레인보우로보틱스",
-            "net_value_eok": 104.2
+            "ticker": "000250",
+            "name": "삼천당제약",
+            "net_value_eok": 109.6
           },
           {
             "rank": 13,
-            "ticker": "069510",
-            "name": "에스텍",
-            "net_value_eok": 103.9
+            "ticker": "295310",
+            "name": "에이치브이엠",
+            "net_value_eok": 101.9
           },
           {
             "rank": 14,
-            "ticker": "448900",
-            "name": "한국피아이엠",
-            "net_value_eok": 101.7
+            "ticker": "445680",
+            "name": "큐리옥스바이오시스템즈",
+            "net_value_eok": 101.6
           },
           {
             "rank": 15,
-            "ticker": "131290",
-            "name": "티에스이",
-            "net_value_eok": 101.5
+            "ticker": "069510",
+            "name": "에스텍",
+            "net_value_eok": 96.3
           },
           {
             "rank": 16,
             "ticker": "475960",
             "name": "토모큐브",
-            "net_value_eok": 89.0
+            "net_value_eok": 95.0
           },
           {
             "rank": 17,
-            "ticker": "456010",
-            "name": "아이씨티케이",
-            "net_value_eok": 88.1
+            "ticker": "263860",
+            "name": "지니언스",
+            "net_value_eok": 82.9
           },
           {
             "rank": 18,
-            "ticker": "445680",
-            "name": "큐리옥스바이오시스템즈",
-            "net_value_eok": 78.4
+            "ticker": "038290",
+            "name": "마크로젠",
+            "net_value_eok": 82.0
           },
           {
             "rank": 19,
-            "ticker": "494120",
-            "name": "큐리오시스",
-            "net_value_eok": 77.7
+            "ticker": "042000",
+            "name": "카페24",
+            "net_value_eok": 81.1
           },
           {
             "rank": 20,
-            "ticker": "031980",
-            "name": "피에스케이홀딩스",
-            "net_value_eok": 73.7
+            "ticker": "494120",
+            "name": "큐리오시스",
+            "net_value_eok": 78.1
           }
         ],
         "net_sell": [
@@ -881,121 +881,121 @@
             "rank": 1,
             "ticker": "108490",
             "name": "로보티즈",
-            "net_value_eok": 467.9
+            "net_value_eok": 435.1
           },
           {
             "rank": 2,
             "ticker": "0091L0",
             "name": "엔키화이트햇",
-            "net_value_eok": 278.6
+            "net_value_eok": 277.4
           },
           {
             "rank": 3,
-            "ticker": "0009K0",
-            "name": "에임드바이오",
-            "net_value_eok": 264.2
+            "ticker": "222800",
+            "name": "심텍",
+            "net_value_eok": 267.1
           },
           {
             "rank": 4,
-            "ticker": "222800",
-            "name": "심텍",
-            "net_value_eok": 234.2
+            "ticker": "0009K0",
+            "name": "에임드바이오",
+            "net_value_eok": 236.4
           },
           {
             "rank": 5,
-            "ticker": "214450",
-            "name": "파마리서치",
-            "net_value_eok": 172.6
+            "ticker": "458870",
+            "name": "씨어스",
+            "net_value_eok": 173.4
           },
           {
             "rank": 6,
-            "ticker": "257720",
-            "name": "실리콘투",
-            "net_value_eok": 167.2
+            "ticker": "214450",
+            "name": "파마리서치",
+            "net_value_eok": 160.7
           },
           {
             "rank": 7,
             "ticker": "480200",
             "name": "인터엑스",
-            "net_value_eok": 157.9
+            "net_value_eok": 157.7
           },
           {
             "rank": 8,
-            "ticker": "240810",
-            "name": "원익IPS",
-            "net_value_eok": 157.1
+            "ticker": "257720",
+            "name": "실리콘투",
+            "net_value_eok": 149.7
           },
           {
             "rank": 9,
-            "ticker": "458870",
-            "name": "씨어스",
-            "net_value_eok": 156.0
+            "ticker": "126340",
+            "name": "비나텍",
+            "net_value_eok": 134.8
           },
           {
             "rank": 10,
-            "ticker": "095610",
-            "name": "테스",
-            "net_value_eok": 133.7
+            "ticker": "086520",
+            "name": "에코프로",
+            "net_value_eok": 123.9
           },
           {
             "rank": 11,
             "ticker": "086450",
             "name": "DK센텔리안",
-            "net_value_eok": 132.9
+            "net_value_eok": 123.8
           },
           {
             "rank": 12,
             "ticker": "491000",
             "name": "리브스메드",
-            "net_value_eok": 125.8
+            "net_value_eok": 123.5
           },
           {
             "rank": 13,
-            "ticker": "041510",
-            "name": "에스엠",
-            "net_value_eok": 125.4
-          },
-          {
-            "rank": 14,
-            "ticker": "086520",
-            "name": "에코프로",
-            "net_value_eok": 124.4
-          },
-          {
-            "rank": 15,
-            "ticker": "126340",
-            "name": "비나텍",
-            "net_value_eok": 123.4
-          },
-          {
-            "rank": 16,
             "ticker": "0159M0",
             "name": "엠디에스코리아",
             "net_value_eok": 119.2
           },
           {
-            "rank": 17,
+            "rank": 14,
+            "ticker": "095610",
+            "name": "테스",
+            "net_value_eok": 113.1
+          },
+          {
+            "rank": 15,
             "ticker": "0158J0",
             "name": "제논",
-            "net_value_eok": 110.3
+            "net_value_eok": 111.4
+          },
+          {
+            "rank": 16,
+            "ticker": "240810",
+            "name": "원익IPS",
+            "net_value_eok": 110.6
+          },
+          {
+            "rank": 17,
+            "ticker": "271160",
+            "name": "하나에어로",
+            "net_value_eok": 109.4
           },
           {
             "rank": 18,
-            "ticker": "271160",
-            "name": "하나에어로",
-            "net_value_eok": 108.4
+            "ticker": "036930",
+            "name": "주성엔지니어링",
+            "net_value_eok": 93.2
           },
           {
             "rank": 19,
             "ticker": "290550",
             "name": "디케이티",
-            "net_value_eok": 88.3
+            "net_value_eok": 83.3
           },
           {
             "rank": 20,
             "ticker": "032500",
             "name": "케이엠더블유",
-            "net_value_eok": 85.9
+            "net_value_eok": 81.9
           }
         ]
       }
